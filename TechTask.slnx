@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TechTask.Api/TechTask.Api.csproj" />
+    <Project Path="src/TechTask.Application/TechTask.Application.csproj" />
+    <Project Path="src/TechTask.Domain/TechTask.Domain.csproj" />
+    <Project Path="src/TechTask.Infrastructure/TechTask.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TechTask.Domain.Tests/TechTask.Domain.Tests.csproj" />
+    <Project Path="tests/TechTask.Integration.Tests/TechTask.Integration.Tests.csproj" />
+  </Folder>
+</Solution>
